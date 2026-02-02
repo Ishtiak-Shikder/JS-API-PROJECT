@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+ <scrip src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <header>
+ <nav>
+    <div class="w-10/12 mx-auto flex justify-between items-center py-5">
+        <div class="flex gap-3"> <img src="images/logo.webp" alt="">
+              <div><h2 class="font-bold text-lg">Peddy</h2></div>
+      </div>
+     <div class="gap-5 flex text-lg">  
+        <a href="#" >Home </a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+    <div class="">
+        <button class="btn btn-danger">sort</button>
+    </div>
+     
+
+    </div>
+ </nav>
+    </header>
+
+    <section class="w-10/12 py-5 mx-auto flex flex-col justify-center items-center ">
+    <div class="w-[700px] text-center">
+   <p class="py-2">Bringing Families Together ❤️‍🔥 </p>
+   <h2 class="text-[rgba(19, 19, 19, 1)] font-bold text-[60px] leading-[1.3]">Your Path to Adoption Starts Here</h2>
+   <p class="text-[15px] text-[#000] py-5 font-normal">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a.</p>
+   <button class="btn bg-[#0E7A81] text-white px-4 py-5 rounded-4 text-bold mt-3">View More</button>
+   <img class="mt-5 w-full h-full object-cover" src="images/pet.webp" alt="">
+    </div>
+
+    </section>
+
+    <section class="w-10/12 py-5 mx-auto flex flex-col justify-center items-center">
+   <h2 class="text-[30px] font-bold py-5">Adopt Your Best Friend</h2>
+   <p class="text-center">It is a long established fact that a reader will be distracted by the readable <br> content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a.</p>
+    </section>
+   <section id="categoryDiv" class="w-9/12 py-10 mx-auto flex justify-evenly">
+   </section>
+   <main>
+    <section class="w-10/12 mx-auto">
+       <div class="flex justify-between">
+        <h2 class="font-bold text-lg">Best Deal For You </h2>
+        <button class="btn bg-[#056e76] text-white px-3 py-5 rounded text-bold">Sort by Price</button>
+       </div>
+    </section>
+
+    <!-- <section id="imgDiv" class="mt-5 flex items-center flex-wrap mx-auto gap-5 w-[400px]">
+      </section> -->
+      <section id="newCart" class="w-10/12 py-5 px-0 gap-3 object-cover mx-auto  flex">
+
+                 <div id="newDiv" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+
+         </div>
+
+         <div id="imgDiv" class="w-[500px] h-[200px] flex flex-wrap  gap-3 py-5">
+
+         </div>
+      </section>
+
+      <section id="popUpDiv">
+
+      </section>
+     
+
+    <button id="showModal" class="btn hidden" onclick="customModal.showModal()">open modal</button>
+    <dialog id="customModal" class="modal modal-bottom sm:modal-middle">
+    <div class="modal-box">
+    <div id="detailContainer" class=""></div>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <p><button class="btn btn-error text-white ">Close</button></p>
+      </form>
+    </div>
+  </div>
+</dialog>
+    <button id="newModal" class="btn hidden" onclick="popUPModal.newModal()">open modal</button>
+    <dialog id="popUPModal" class="modal modal-bottom sm:modal-middle">
+    <div class="modal-box">
+    <div id="popUpDiv" class=""></div>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <p><button class="btn btn-error text-white ">Close</button></p>
+      </form>
+    </div>
+  </div>
+</dialog>
+   </main>
+
+ <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10 ">
+  <div class="w-10/12 mx-auto flex justify-between items-center ">
+  <nav class="flex flex-col">
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav class="flex flex-col">
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav class="flex flex-col">
+    <h6 class="footer-title">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  </div>
+</footer>
+    
+<script src="category.js"></script>
+<script src="petDetails.js"></script>
+</body>
+</html>
